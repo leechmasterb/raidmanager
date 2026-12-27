@@ -1,4 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html>
 <html lang="en">
 	<head title="Raid Manager"  >
 		<title>Raid Manager</title>
@@ -11,7 +11,6 @@
 		<Meta content="no-cache" http-equiv="cache-controll" >
 		<Meta http-equiv="expires" >
 		<Meta content="no-cache" http-equiv="pragma" >
-		<Meta name="apple-mobile-web-app-capable" content="yes" >
 		<Meta name="keywords" content="" >
 		<Meta name="description" content="Life is horror" >
 		<Meta name="classification" content="App,Webapp" >
@@ -22,7 +21,17 @@
 		<Meta name="creator" content="(SCHEME=URL)http://www.leechlabs.org" >
 		<Meta name="identifier" content="(SCHEME=URI)http://www.leechlabs.org" >
 		<Meta name="rights" content="Copyright (c) 2023 Leechlabs.org" >
-		<link rel="manifest" href="raidmanager.webmanifest" />
+		<link rel="manifest" href="manifest.json" />
+		 <script>
+			const xhttp = new XMLHttpRequest();
+			xhttp.onreadystatechange = function() {
+				if (this.readyState == 4 && this.status == 200) {
+					console.log("visitor count: "+this.responseText);
+				}
+			};
+			xhttp.open("GET", "./counter/counter.php");
+			xhttp.send();
+		</script>	
 		<script type="text/javascript" charset="utf-8" >		
 			var turdjs = window.turdjs ={};
 			turdjs.allowCaching=true;
@@ -85,102 +94,205 @@
 											<th><div class= "contentCell">Add</div></th>
 										</tr>
 									</thead>
-									<tbody>
-									
+									<tbody>									
 										<tr>
 											<td><div class= "contentCell">1</div></td>
-											<td><div class= "contentCell">51</div></td>
-											<td><div class= "contentCell">WD</div></td>
-											<td><div class= "contentCell">5596304</div></td>
+											<td><div class= "contentCell">53</div></td>
+											<td><div class= "contentCell">WD Blue</div></td>
+											<td><div class= "contentCell">3456409</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
-										</tr>
-									
+										</tr>										
+										<tr>
+											<td><div class= "contentCell">1</div></td>
+											<td><div class= "contentCell">54</div></td>
+											<td><div class= "contentCell">HP</div></td>
+											<td><div class= "contentCell">39971484</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>										
+										<tr>
+											<td><div class= "contentCell">1</div></td>
+											<td><div class= "contentCell">54</div></td>
+											<td><div class= "contentCell">WD Purple</div></td>
+											<td><div class= "contentCell">36743437</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>										
 										<tr>
 											<td><div class= "contentCell">2</div></td>
-											<td><div class= "contentCell">62</div></td>
+											<td><div class= "contentCell">42</div></td>
+											<td><div class= "contentCell">WD Red</div></td>
+											<td><div class= "contentCell">1656688</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">2</div></td>
+											<td><div class= "contentCell">58</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">21965022</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">2</div></td>
+											<td><div class= "contentCell">59</div></td>
+											<td><div class= "contentCell">IBM</div></td>
+											<td><div class= "contentCell">33273729</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>																		
+										<tr>
+											<td><div class= "contentCell">2</div></td>
+											<td><div class= "contentCell">61</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
 											<td><div class= "contentCell">9302108</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
 										<tr>
 											<td><div class= "contentCell">2</div></td>
-											<td><div class= "contentCell">66</div></td>
-											<td><div class= "contentCell">WD</div></td>
-											<td><div class= "contentCell">14774391</div></td>
+											<td><div class= "contentCell">62</div></td>
+											<td><div class= "contentCell">HPE</div></td>
+											<td><div class= "contentCell">30369288</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-																				
 										<tr>
 											<td><div class= "contentCell">3</div></td>
-											<td><div class= "contentCell">82</div></td>
+											<td><div class= "contentCell">51</div></td>
+											<td><div class= "contentCell">EMC</div></td>
+											<td><div class= "contentCell">39944406</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">3</div></td>
+											<td><div class= "contentCell">89</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
 											<td><div class= "contentCell">9115250</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-																			
+										<tr>
+											<td><div class= "contentCell">3</div></td>
+											<td><div class= "contentCell">89</div></td>
+											<td><div class= "contentCell">WD Purple</div></td>
+											<td><div class= "contentCell">23238347</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										
+																				
 										<tr>
 											<td><div class= "contentCell">4</div></td>
-											<td><div class= "contentCell">82</div></td>
-											<td><div class= "contentCell">Toshiba</div></td>
-											<td><div class= "contentCell">16310157</div></td>
+											<td><div class= "contentCell">67</div></td>
+											<td><div class= "contentCell">HPE</div></td>
+											<td><div class= "contentCell">30153724</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
 										<tr>
 											<td><div class= "contentCell">4</div></td>
-											<td><div class= "contentCell">82</div></td>
-											<td><div class= "contentCell">Toshiba</div></td>
-											<td><div class= "contentCell">12546010</div></td>
-											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
-										</tr>
-										<tr>
-											<td><div class= "contentCell">4</div></td>
-											<td><div class= "contentCell">86</div></td>
+											<td><div class= "contentCell">83</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
 											<td><div class= "contentCell">20922676</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">4</div></td>
+											<td><div class= "contentCell">88</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">12546010</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>																				
 										<tr>
 											<td><div class= "contentCell">6</div></td>
-											<td><div class= "contentCell">133</div></td>
+											<td><div class= "contentCell">128</div></td>
 											<td><div class= "contentCell">Toshiba</div></td>
-											<td><div class= "contentCell">15862152</div></td>
+											<td><div class= "contentCell">12769572</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">6</div></td>
+											<td><div class= "contentCell">134</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">30234704</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">6</div></td>
+											<td><div class= "contentCell">144</div></td>
+											<td><div class= "contentCell">WD Purple</div></td>
+											<td><div class= "contentCell">23238345</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">6</div></td>
+											<td><div class= "contentCell">146</div></td>
+											<td><div class= "contentCell">WD RED</div></td>
+											<td><div class= "contentCell">22886687</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
 										<tr>
 											<td><div class= "contentCell">8</div></td>
-											<td><div class= "contentCell">146</div></td>
+											<td><div class= "contentCell">127</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
 											<td><div class= "contentCell">10376097</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
 										<tr>
-											<td><div class= "contentCell">10</div></td>
-											<td><div class= "contentCell">175</div></td>
-											<td><div class= "contentCell">Toshiba</div></td>
-											<td><div class= "contentCell">8922778</div></td>
+											<td><div class= "contentCell">8</div></td>
+											<td><div class= "contentCell">173</div></td>
+											<td><div class= "contentCell">WD Blue</div></td>
+											<td><div class= "contentCell">40076321</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">8</div></td>
+											<td><div class= "contentCell">179</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">16642039</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">8</div></td>
+											<td><div class= "contentCell">180</div></td>
+											<td><div class= "contentCell">WD Purple</div></td>
+											<td><div class= "contentCell">40246631</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>																				
+										<tr>
+											<td><div class= "contentCell">10</div></td>
+											<td><div class= "contentCell">198</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">30112512</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">10</div></td>
+											<td><div class= "contentCell">217</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">8922785</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">10</div></td>
+											<td><div class= "contentCell">223</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">16278068</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
 										<tr>
 											<td><div class= "contentCell">12</div></td>
-											<td><div class= "contentCell">199</div></td>
+											<td><div class= "contentCell">239</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">11697489</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">12</div></td>
+											<td><div class= "contentCell">248</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">11308738</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">12</div></td>
+											<td><div class= "contentCell">251</div></td>
 											<td><div class= "contentCell">Toshiba</div></td>
 											<td><div class= "contentCell">8783334</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
-										</tr>
-										
-										<tr>
-											<td><div class= "contentCell">14</div></td>
-											<td><div class= "contentCell">235</div></td>
-											<td><div class= "contentCell">Seagate</div></td>
-											<td><div class= "contentCell">16410315</div></td>
-											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
-										</tr>
-										
+										</tr>										
 										<tr>
 											<td><div class= "contentCell">14</div></td>
 											<td><div class= "contentCell">239</div></td>
@@ -188,68 +300,137 @@
 											<td><div class= "contentCell">8783335</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
 										<tr>
-											<td><div class= "contentCell">16</div></td>
-											<td><div class= "contentCell">246</div></td>
+											<td><div class= "contentCell">14</div></td>
+											<td><div class= "contentCell">272</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
-											<td><div class= "contentCell">15299230</div></td>
+											<td><div class= "contentCell">12254101</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">14</div></td>
+											<td><div class= "contentCell">290</div></td>
+											<td><div class= "contentCell">WD</div></td>
+											<td><div class= "contentCell">31932189</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>										
 										<tr>
 											<td><div class= "contentCell">16</div></td>
-											<td><div class= "contentCell">249</div></td>
+											<td><div class= "contentCell">268</div></td>
 											<td><div class= "contentCell">Toshiba</div></td>
 											<td><div class= "contentCell">12929416</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">16</div></td>
+											<td><div class= "contentCell">257</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">12450974</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">16</div></td>
+											<td><div class= "contentCell">300</div></td>
+											<td><div class= "contentCell">WD</div></td>
+											<td><div class= "contentCell">13546374</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
 										<tr>
 											<td><div class= "contentCell">18</div></td>
-											<td><div class= "contentCell">282</div></td>
-											<td><div class= "contentCell">Seagate</div></td>
-											<td><div class= "contentCell">17828191</div></td>
+											<td><div class= "contentCell">285</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">17748328</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-																				
 										<tr>
-											<td><div class= "contentCell">20</div></td>
-											<td><div class= "contentCell">317</div></td>
+											<td><div class= "contentCell">18</div></td>
+											<td><div class= "contentCell">293</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
-											<td><div class= "contentCell">17795518</div></td>
+											<td><div class= "contentCell">13961890</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">18</div></td>
+											<td><div class= "contentCell">349</div></td>
+											<td><div class= "contentCell">WD</div></td>
+											<td><div class= "contentCell">13546369</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
 										<tr>
 											<td><div class= "contentCell">20</div></td>
-											<td><div class= "contentCell">299</div></td>
+											<td><div class= "contentCell">307</div></td>
 											<td><div class= "contentCell">Toshiba</div></td>
 											<td><div class= "contentCell">23132349</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-																			
 										<tr>
-											<td><div class= "contentCell">22</div></td>
-											<td><div class= "contentCell">395</div></td>
-											<td><div class= "contentCell">WD</div></td>
-											<td><div class= "contentCell">23346912</div></td>
+											<td><div class= "contentCell">20</div></td>
+											<td><div class= "contentCell">320</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">43445391</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
+										<tr>
+											<td><div class= "contentCell">20</div></td>
+											<td><div class= "contentCell">462</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">21543028</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>										
 										<tr>
 											<td><div class= "contentCell">22</div></td>
-											<td><div class= "contentCell">405</div></td>
+											<td><div class= "contentCell">321</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">39059147</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">22</div></td>
+											<td><div class= "contentCell">340</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">52629735</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>													
+										<tr>
+											<td><div class= "contentCell">22</div></td>
+											<td><div class= "contentCell">412</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
 											<td><div class= "contentCell">25285222</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
-										
 										<tr>
 											<td><div class= "contentCell">22</div></td>
-											<td><div class= "contentCell">455</div></td>
+											<td><div class= "contentCell">440</div></td>
+											<td><div class= "contentCell">WD</div></td>
+											<td><div class= "contentCell">23346912</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">24</div></td>
+											<td><div class= "contentCell">277</div></td>
 											<td><div class= "contentCell">Seagate</div></td>
-											<td><div class= "contentCell">35977315</div></td>
+											<td><div class= "contentCell">54239331</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">24</div></td>
+											<td><div class= "contentCell">369</div></td>
+											<td><div class= "contentCell">Toshiba</div></td>
+											<td><div class= "contentCell">53695102</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">26</div></td>
+											<td><div class= "contentCell">437</div></td>
+											<td><div class= "contentCell">WD</div></td>
+											<td><div class= "contentCell">52493545</div></td>
+											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
+										</tr>
+										<tr>
+											<td><div class= "contentCell">30</div></td>
+											<td><div class= "contentCell">561</div></td>
+											<td><div class= "contentCell">Seagate</div></td>
+											<td><div class= "contentCell">49487595</div></td>
 											<td style = "width: 20px;"><div class= "contentCell" style = "font-weight: bold;">+</div></td>
 										</tr>
 										<!--

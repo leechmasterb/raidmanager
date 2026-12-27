@@ -1,0 +1,38 @@
+<html>
+	<head title="Website Counter">
+		<title>Website Counter</title>		
+		<Meta content="text/html; charset=iso-8859-1" charset="utf-8" http-equiv="Content-Type" >
+		<Meta name="viewport" content="user-scalable=no, minimal-ui, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" >
+		<Meta name="mobile-web-app-capable" content="yes" >
+		<Meta name="apple-mobile-web-app-capable" content="yes" >
+		<Meta content="no-cache" http-equiv="cache-controll" >
+		<Meta http-equiv="expires" >
+		<Meta content="no-cache" http-equiv="pragma" >
+		<Meta name="keywords" content="music,emanuel,hediger,blues,industrial,metal" >
+		<Meta name="description" content="Emanuel Emil Sebastian Hediger is a musician." >
+		<Meta name="classification" content="Music,Artist,Website" >
+		<Meta name="language" content="en" >
+		<Meta name="author" content="Emanuel Hediger" >
+		<Meta name="creator" content="Leechlabs.org" >
+		<Meta name="creator" content="(SCHEME=EMAIL)musish@leechlabs.org" >
+		<Meta name="creator" content="(SCHEME=URL)http://www.leechlabs.org" >
+		<Meta name="identifier" content="(SCHEME=URI)http://www.leechlabs.org" >
+		<Meta name="rights" content="Copyright (c) 2024 Leechlabs.org" >
+		<script>
+			var isLocalHost = function() {return location.hostname.includes("192")||location.hostname.includes("127.0.0.1")||location.hostname.includes("localhost");};
+			if (window.location.href.includes("www.") || (location.protocol !== "https:" && !isLocalHost()))
+			location.replace(window.location.href.replace("www.", "").replace("http:", "https:"));			
+			const xhttp = new XMLHttpRequest();
+			xhttp.onreadystatechange = function() {
+				if (this.readyState == 4 && this.status == 200)
+				document.getElementById("counter").innerHTML = this.responseText;
+			};
+			xhttp.open("GET", "./counter_data.txt");
+			xhttp.send();
+		</script>
+	</head>
+	<body>
+		<p><h4>Page Counter</h4></p>
+		<p><div style = "display:inline-block;font-size: 16px;font-weight:bold;margin-right:4px;">Count:</div><div id = "counter" style = "display:inline-block"></div></p>
+	</body>
+</html>
